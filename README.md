@@ -6,11 +6,11 @@ Dark Mode Toggle is a simple and responsive front-end project built using HTML, 
 
 ## ✨ Features
 
-- 🌗 Light and Dark mode toggle
-- 💾 Saves user preference using `localStorage`
-- 🎨 Smooth transition animations
-- 📱 Fully responsive design
-- ⚡ Automatically detects system theme preference
+- Light and Dark mode toggle
+- Saves user preference using `localStorage`
+- Smooth transition animations
+- Fully responsive design
+- Automatically detects system theme preference
 
 ---
 
@@ -34,15 +34,6 @@ dark-mode-toggle/
 - HTML5 - Semantic structure
 - CSS3 - Flexbox, Variables, and Animations
 - JavaScript - Vanilla JS
-
----
-
-## 🚀 Getting Started
-
-Clone the repository and open `index.html` in the browser.
-```bash
-git clone https://github.com/md-asif-hassan/dark-mode-toggle.git
-```
 
 ---
 
