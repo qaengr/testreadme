@@ -58,11 +58,11 @@ git clone https://github.com/md-asif-hassan/dark-mode-toggle.git
 
 <!-- Preview Screenshots -->
 <p align="center">
-  <a href="screenshots/light-mode-preview.png"><img src="screenshots/light-mode-preview.png" width="45%" alt="Light Mode Preview" align="top"><a>
+  <a href="screenshots/light-mode-preview.png"><img src="screenshots/light-mode-preview.png" width="45%" alt="Light Mode Preview" align="top"></a>
   <a href="screenshots/dark-mode-preview.png"><img src="screenshots/dark-mode-preview.png" width="45%" alt="Dark Mode Preview" align="top"></a>
 </p>
 
 ---
 
 ## 👤 Author
-**Md. Asif Hassan** 
+Md. Asif Hassan
