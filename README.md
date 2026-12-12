@@ -1,6 +1,6 @@
 # 🌙 Dark Mode Toggle
 
-Dark Mode Toggle is a simple and responsive front-end project built using HTML, CSS, and JavaScript. It allows users to switch between light and dark themes with a smooth animation effect. The selected theme is saved in the browser using localStorage. This ensures that the preference remains even after refreshing the page.
+Dark Mode Toggle is a simple and responsive front-end project built using HTML, CSS, and JavaScript. It allows users to switch between light and dark themes with a smooth animation effect. The selected theme is saved in the browser using `localStorage`. This ensures that the preference remains even after refreshing the page.
 
 ---
 
